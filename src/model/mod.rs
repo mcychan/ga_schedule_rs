@@ -1,0 +1,10 @@
+pub mod configuration;
+pub mod constant;
+pub mod course;
+pub mod course_class;
+pub mod criteria;
+pub mod professor;
+pub mod reservation;
+pub mod room;
+pub mod schedule;
+pub mod students_group;

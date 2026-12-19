@@ -1,0 +1,26 @@
+[package]
+name = "ga_schedule_rs"
+version = "1.2.6"
+edition = "2024"
+build = "src/build.rs"
+license = "MIT"
+documentation = "https://docs.rs/ga_schedule_rs"
+readme = "README.md"
+repository = "https://github.com/mcychan/ga_schedule_rs"
+description = "Making a Class Schedule Using a Genetic Algorithm"
+default-run = "ga_schedule_rs"
+
+[dependencies]
+rand = "0.10.5"
+rayon = "1.12.0"
+
+[[bin]]
+name = "ga_schedule_rs"
+path = "src/main.rs"
+
+[[bin]]
+name = "open_api"
+path = "src/bin/open_api.rs"
+
+[build-dependencies]
+winres = "0.1"
